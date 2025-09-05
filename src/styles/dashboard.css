@@ -1,0 +1,98 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #0f0f23;
+  color: white;
+  font-family: 'Courier New', monospace;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.banner {
+  background: linear-gradient(90deg, #00ff00, #00ffff);
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.alert {
+  color: red;
+  font-size: 1.2em;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+.map-section {
+  flex: 0 0 70%;
+  position: relative;
+}
+
+.sidebar {
+  flex: 0 0 30%;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  overflow-y: auto;
+}
+
+.stats-panel {
+  margin-bottom: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 255, 0, 0.1);
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #00ff00;
+}
+
+.icon {
+  font-size: 2em;
+  margin-right: 10px;
+}
+
+.value {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.label {
+  font-size: 0.8em;
+}
+
+.charts {
+  margin-top: 20px;
+}
+
+.chart-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.chart {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 5px;
+}
